@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
 <title>Ten questions worksheet</title>
 <meta name="claude:search" content="A worksheet for drug development teams: ten questions to ask about a drug before its last large trial. A person writes the evidence, marks each answer strong, weak or unknown, and gives every problem an owner, a budget and a date. It makes a one-page summary to copy or save, and includes a worked Regranex example. Black header with a footprint made of dots and orange marks. Also a checklist or premortem for a drug.">
 <style>
@@ -34,7 +35,7 @@ header{background:#14161c;color:#fff;position:relative;overflow:hidden;color-sch
 header .in{padding-block:30px 26px;position:relative}
 header h1{font-size:clamp(32px,5vw,50px);max-width:13em}
 .lead{max-width:37em;margin-top:12px;color:#d5d9e0}
-.foot{position:absolute;right:max(3vw,calc(50% - 580px));top:22px;height:430px;width:auto}
+.foot{pointer-events:none;position:absolute;right:max(3vw,calc(50% - 580px));top:22px;height:430px;width:auto}
 .top{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .top button{border-color:#7d8594}.top button:hover{border-color:#fff}.top .go{background:#fff;color:#14161c;border-color:#fff}
 .meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px;max-width:860px}
@@ -42,6 +43,7 @@ header h1{font-size:clamp(32px,5vw,50px);max-width:13em}
 .meta input,.meta select{background:#14161c;border-color:#7d8594}
 .meta .two{grid-column:span 2}
 #stageNote{margin-top:14px;color:#d5d9e0;font-size:15px;max-width:44em;min-height:1.5em}
+@media(min-width:901px){.meta,.lead,#stageNote{max-width:min(860px,calc(100% - 215px))}}
 @media(max-width:900px){.foot{opacity:.28;right:-60px}}
 @media(max-width:620px){.meta{grid-template-columns:minmax(0,1fr)}.meta .two{grid-column:auto}.foot{right:-90px;top:-10px;opacity:.24}}
 #exbar{background:var(--orf);color:#14161c}
